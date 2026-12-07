@@ -1,0 +1,251 @@
+﻿eingabe_id;strasse;hausnummer;plz
+1;Hauptstraße;23;45130
+2;Friedrich-Ebert-Straße;38;45128
+3;Kastanienweg;36a;45130
+4;Ringstraße;2;45128
+5;Wiesenstraße;27a;45130
+6;Zur Alten Zeche;1;45130
+7;Zur Alten Zeche;45;45130
+8;Hauptstraße;3;45130
+9;Wiesenstraße;21;45130
+10;Schulstraße;8;45127
+11;Zur Alten Zeche;46;45130
+12;Wiesenstraße;36a;45130
+13;Hauptstraße;34;45130
+14;Bergstraße;25;45130
+15;Bergstraße;46;45130
+16;Friedrich-Ebert-Straße;35;45128
+17;Gartenstraße;34;45128
+18;Ringstraße;4;45128
+19;Kirchweg;34;45127
+20;Kirchweg;24;45127
+21;Ringstraße;36a;45128
+22;Lindenallee;45;45127
+23;Hauptstraße;9a;45130
+24;Bahnhofstraße;13;45127
+25;Friedrich-Ebert-Straße;26;45128
+26;Bahnhofstraße;49;45127
+27;Kastanienweg;37;45130
+28;Rosenweg;25;45128
+29;Zur Alten Zeche;27a;45130
+30;Schulstraße;8;45130
+31;Bahnhofstraße;32;45127
+32;Wiesenstraße;7;45130
+33;Hauptstraße;40;45130
+34;Ringstraße;17;45128
+35;Kastanienweg;27;45130
+36;Kirchweg;10;45127
+37;Friedrich-Ebert-Straße;40;45128
+38;Gartenstraße;23;45128
+39;Kastanienweg;11;45130
+40;Schulstraße;30;45127
+41;Wiesenstraße;12;45130
+42;Lindenallee;34;45127
+43;Kastanienweg;29;45130
+44;Kirchweg;22;45127
+45;Bahnhofstraße;56;45127
+46;Hauptstraße;24;45130
+47;Schulstraße;3;45130
+48;Wiesenstraße;40;45130
+49;Gartenstraße;31;45128
+50;Schulstraße;33;45130
+51;Friedrich-Ebert-Straße;48;45128
+52;Hauptstraße;45a;45130
+53;Am Mühlenbach;40;45127
+54;Am Mühlenbach;1;45127
+55;Hauptstraße;15;45130
+56;Ringstraße;16;45128
+57;Zur Alten Zeche;26;45130
+58;Kastanienweg;18;45130
+59;Wiesenstraße;42;45130
+60;Bahnhofstraße;53;45127
+61;Am Mühlenbach;42;45127
+62;Schulstraße;15;45130
+63;Bergstraße;22;45130
+64;Kastanienweg;25;45130
+65;Zur Alten Zeche;4;45130
+66;Schulstraße;14;45130
+67;Rosenweg;19;45128
+68;Schulstraße;36;45130
+69;Wiesenstraße;11;45130
+70;Hauptstraße;6;45130
+71;Friedrich-Ebert-Straße;18;45128
+72;Schulstraße;27a;45127
+73;Kirchweg;20;45127
+74;Schulstraße;17;45130
+75;Rosenweg;1;45128
+76;Rosenweg;2;45128
+77;Gartenstraße;39;45128
+78;Kastanienweg;33;45130
+79;Wiesenstraße;18a;45130
+80;Kirchweg;9;45127
+81;Rosenweg;11;45128
+82;Ringstraße;14;45128
+83;Zur Alten Zeche;3;45130
+84;Wiesenstraße;41;45130
+85;Lindenallee;2;45127
+86;Gartenstraße;14;45128
+87;Friedrich-Ebert-Straße;47;45128
+88;Rosenweg;27a;45128
+89;Lindenallee;5;45127
+90;Bergstraße;39;45130
+91;Bahnhofstraße;9a;45127
+92;Bergstraße;24;45130
+93;Lindenallee;30;45127
+94;Bergstraße;42;45130
+95;Kastanienweg;35;45130
+96;Zur Alten Zeche;6;45130
+97;Schulstraße;4;45130
+98;Gartenstraße;49;45128
+99;Lindenallee;3;45127
+100;Hauptstraße;4;45130
+101;Schulstraße;21;45130
+102;Wiesenstraße;32;45130
+103;Bergstraße;19;45130
+104;Kastanienweg;38;45130
+105;Wiesenstraße;20;45130
+106;Friedrich-Ebert-Straße;20;45128
+107;Wiesenstraße;35;45130
+108;Hauptstraße;27;45130
+109;Hauptstraße;42;45130
+110;Zur Alten Zeche;34;45130
+111;Friedrich-Ebert-Straße;46;45128
+112;Schulstraße;25;45127
+113;Friedrich-Ebert-Straße;30;45128
+114;Gartenstraße;28;45128
+115;Wiesenstraße;8;45130
+116;Am Mühlenbach;26;45127
+117;Wiesenstraße;39;45130
+118;Gartenstraße;24;45128
+119;Hauptstraße;38;45130
+120;Schulstraße;20;45130
+121;FRIEDRICH-EBERT-STRASSE;14;45128
+122;Schulstrasse;10;45127
+123;HAUPTSTRASSE;54a;45130
+124;hauptstraße;1;45130
+125;Bahnhofstrasse;55;45127
+126; wiesenstraße  ;18;45130
+127;wiesenstraße;3 ;45130
+128;Berg Straße;18a;45130
+129;FRIEDRICH-EBERT-STRASSE;3;45128
+130;Wiesenstrasse;9a;45130
+131;ZUR ALTEN ZECHE;13;45130
+132;kastanienweg;34;45130
+133;Schulstrasse;28;45130
+134; hauptstraße  ;36;45130
+135;lindenallee;12 ;45127
+136;Ring Straße;35;45128
+137;KIRCHWEG;11;45127
+138;Bergstrasse;20;45130
+139;LINDENALLEE;44;45127
+140;bahnhofstraße;24;45127
+141;  rosenweg ;12;45128
+142; schulstraße  ;21;45127
+143;kirchweg;29 ;45127
+144;Garten Straße;6;45128
+145;LINDENALLEE;35;45127
+146;Bahnhofstrasse;23;45127
+147;BERGSTRASSE;1;45130
+148;ringstraße;44;45128
+149;Am Muehlenbach;19;45127
+150; schulstraße  ;10;45130
+151;gartenstraße;22 ;45128
+152;Garten Straße;9a;45128
+153;AM MÜHLENBACH;31;45127
+154;Ringstrasse;36;45128
+155;LINDENALLEE;9;45127
+156;kastanienweg;24;45130
+157;Hauptstrasse;16;45130
+158; schulstraße  ;2;45130
+159;gartenstraße;29 ;45128
+160;ROSENWEG;16;45128
+161;ROSENWEG;20;45128
+162;ZUR ALTEN ZECHE;42;45130
+163;AM MÜHLENBACH;9a;45127
+164;schulstraße;12;45127
+165;Wiesenstrasse;33;45130
+166; gartenstraße  ;44;45128
+167;gartenstraße;12 ;45128
+168;Ring Straße;1;45128
+169;FRIEDRICH-EBERT-STRASSE;7;45128
+170;FRIEDRICH-EBERT-STRASSE;53;45128
+171;WIESENSTRASSE;24;45130
+172;bahnhofstraße;21;45127
+173;Hauptstrasse;59;45130
+174; hauptstraße  ;29;45130
+175;bahnhofstraße;3 ;45127
+176;Ringstraße;7;
+177;Gartenstraße;5;
+178;Rosenweg;18a;
+179;Zur Alten Zeche;28;
+180;Kastanienweg;9;
+181;Kstanienweg;39;45130
+182;Ringstraeß;47;45128
+183;Hauptetraße;48;45130
+184;Ringtraße;41;45128
+185;Schulstraeß;18;45127
+186;Schulseraße;38;45130
+187;Linenallee;33;45127
+188;Krichweg;30;45127
+189;Rinestraße;26;45128
+190;Am Mühlenbch;30;45127
+191;Bergstraeß;11;45130
+192;Hauptstreße;56;45130
+193;Bhnhofstraße;50;45127
+194;Zur Alten eZche;40;45130
+195;Resenweg;14;45128
+196;Bahnhofstrße;43;45127
+197;Friedrich-Ebert-Straeß;42;45128
+198;Hauptstraßa;53;45130
+199;Friedrich-Eber-Straße;33;45128
+200;Krichweg;15;45127
+201;Kastanieneeg;31;45130
+202;Rsenweg;26;45128
+203;Haupttsraße;36a;45130
+204;Bahnhoestraße;45;45127
+205;Krchweg;17;45127
+206;Zur Alten eZche;36a;45130
+207;Am Mühleebach;32;45127
+208;Schulstraß;32;45127
+209;Zur Aletn Zeche;11;45130
+210;Bahnhofstraßa;51;45127
+211;Huptstraße;31;45130
+212;Hauptstrßae;18a;45130
+213;Kerchweg;23;45127
+214;Bergstrße;29;45130
+215;Zur Alten Zeceh;31;45130
+216;Am Müelenbach;27a;45127
+217;Brgstraße;36;45130
+218;Krichweg;4;45127
+219;Lindenaelee;43;45127
+220;Ringtraße;45a;45128
+221;Bahnhofstraße;58;45127
+222;Lindenallee;54;45127
+223;Kirchweg;44;45127
+224;Am Mühlenbach;48;45127
+225;Schulstraße;38;45127
+226;Gartenstraße;60;45128
+227;Rosenweg;36;45128
+228;Friedrich-Ebert-Straße;62;45128
+229;Ringstraße;56;45128
+230;Schulstraße;42;45130
+231;Bergstraße;54;45130
+232;Hauptstraße;68;45130
+233;Zur Alten Zeche;48;45130
+234;Kastanienweg;44;45130
+235;Wiesenstraße;48;45130
+236;Im Winkel;3;45127
+237;Talsperrenweg;4;45127
+238;Uhlandplatz;5;45127
+239;Am Kanal;6;45127
+240;Möwenstieg;7;45127
+241;Pfarrer-Kneipp-Ring;8;45128
+242;Ostpark;9;45128
+243;Hügelpfad;10;45128
+244;Zum Sportplatz;11;45128
+245;Fasanenhof;12;45130
+246;Erlenbruch;13;45130
+247;Heideblick;14;45130
+248;Burgtor;15;45130
+249;Am Wasserturm;16;45130
+250;Quellenhang;17;45130

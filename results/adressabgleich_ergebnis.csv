@@ -1,0 +1,251 @@
+﻿eingabe_id;eingabe_strasse;eingabe_hausnummer;eingabe_plz;klasse;klasse_de;klasse_en;score;ref_id;treffer_strasse;treffer_hausnummer;treffer_plz;x;y;hinweis
+1;Hauptstraße;23;45130;A;Exakt;Exact;100.0;587;Hauptstraße;23;45130;362552.26;5702133.1;
+2;Friedrich-Ebert-Straße;38;45128;A;Exakt;Exact;100.0;386;Friedrich-Ebert-Straße;38;45128;361607.7;5701466.18;
+3;Kastanienweg;36a;45130;A;Exakt;Exact;100.0;721;Kastanienweg;36a;45130;363334.58;5702093.69;
+4;Ringstraße;2;45128;A;Exakt;Exact;100.0;410;Ringstraße;2;45128;361933.32;5701112.77;
+5;Wiesenstraße;27a;45130;A;Exakt;Exact;100.0;755;Wiesenstraße;27a;45130;362605.75;5702295.79;
+6;Zur Alten Zeche;1;45130;A;Exakt;Exact;100.0;631;Zur Alten Zeche;1;45130;363145.48;5701712.89;
+7;Zur Alten Zeche;45;45130;A;Exakt;Exact;100.0;679;Zur Alten Zeche;45;45130;363146.5;5702197.46;
+8;Hauptstraße;3;45130;A;Exakt;Exact;100.0;565;Hauptstraße;3;45130;362332.59;5702135.6;
+9;Wiesenstraße;21;45130;A;Exakt;Exact;100.0;748;Wiesenstraße;21;45130;362531.0;5702294.56;
+10;Schulstraße;8;45127;A;Exakt;Exact;100.0;218;Schulstraße;8;45127;362072.0;5700437.15;
+11;Zur Alten Zeche;46;45130;A;Exakt;Exact;100.0;681;Zur Alten Zeche;46;45130;363174.51;5702194.6;
+12;Wiesenstraße;36a;45130;A;Exakt;Exact;100.0;765;Wiesenstraße;36a;45130;362695.32;5702266.78;
+13;Hauptstraße;34;45130;A;Exakt;Exact;100.0;599;Hauptstraße;34;45130;362663.71;5702106.66;
+14;Bergstraße;25;45130;A;Exakt;Exact;100.0;534;Bergstraße;25;45130;362576.25;5701975.66;
+15;Bergstraße;46;45130;A;Exakt;Exact;100.0;558;Bergstraße;46;45130;362796.65;5701946.57;
+16;Friedrich-Ebert-Straße;35;45128;A;Exakt;Exact;100.0;382;Friedrich-Ebert-Straße;35;45128;361586.75;5701495.7;
+17;Gartenstraße;34;45128;A;Exakt;Exact;100.0;284;Gartenstraße;34;45128;361565.01;5701147.33;
+18;Ringstraße;4;45128;A;Exakt;Exact;100.0;412;Ringstraße;4;45128;361935.25;5701134.2;
+19;Kirchweg;34;45127;A;Exakt;Exact;100.0;154;Kirchweg;34;45127;361603.09;5700706.42;
+20;Kirchweg;24;45127;A;Exakt;Exact;100.0;143;Kirchweg;24;45127;361493.06;5700707.73;
+21;Ringstraße;36a;45128;A;Exakt;Exact;100.0;448;Ringstraße;36a;45128;361933.82;5701493.29;
+22;Lindenallee;45;45127;A;Exakt;Exact;100.0;111;Lindenallee;45;45127;361697.88;5700575.71;
+23;Hauptstraße;9a;45130;A;Exakt;Exact;100.0;572;Hauptstraße;9a;45130;362406.95;5702133.3;
+24;Bahnhofstraße;13;45127;A;Exakt;Exact;100.0;14;Bahnhofstraße;13;45127;361345.83;5700413.35;
+25;Friedrich-Ebert-Straße;26;45128;A;Exakt;Exact;100.0;372;Friedrich-Ebert-Straße;26;45128;361476.48;5701466.44;
+26;Bahnhofstraße;49;45127;A;Exakt;Exact;100.0;54;Bahnhofstraße;49;45127;361741.98;5700414.12;
+27;Kastanienweg;37;45130;A;Exakt;Exact;100.0;722;Kastanienweg;37;45130;363305.45;5702107.45;
+28;Rosenweg;25;45128;A;Exakt;Exact;100.0;334;Rosenweg;25;45128;361476.76;5701334.58;
+29;Zur Alten Zeche;27a;45130;A;Exakt;Exact;100.0;660;Zur Alten Zeche;27a;45130;363146.47;5702007.33;
+30;Schulstraße;8;45130;A;Exakt;Exact;100.0;471;Schulstraße;8;45130;362379.68;5701787.99;
+31;Bahnhofstraße;32;45127;A;Exakt;Exact;100.0;35;Bahnhofstraße;32;45127;361542.23;5700386.74;
+32;Wiesenstraße;7;45130;A;Exakt;Exact;100.0;732;Wiesenstraße;7;45130;362379.33;5702295.08;
+33;Hauptstraße;40;45130;A;Exakt;Exact;100.0;606;Hauptstraße;40;45130;362730.35;5702106.25;
+34;Ringstraße;17;45128;A;Exakt;Exact;100.0;426;Ringstraße;17;45128;361904.63;5701288.2;
+35;Kastanienweg;27;45130;A;Exakt;Exact;100.0;710;Kastanienweg;27;45130;363305.33;5701998.33;
+36;Kirchweg;10;45127;A;Exakt;Exact;100.0;128;Kirchweg;10;45127;361338.32;5700704.74;
+37;Friedrich-Ebert-Straße;40;45128;A;Exakt;Exact;100.0;388;Friedrich-Ebert-Straße;40;45128;361631.31;5701464.29;
+38;Gartenstraße;23;45128;A;Exakt;Exact;100.0;272;Gartenstraße;23;45128;361453.74;5701172.12;
+39;Kastanienweg;11;45130;A;Exakt;Exact;100.0;693;Kastanienweg;11;45130;363307.24;5701822.61;
+40;Schulstraße;30;45127;A;Exakt;Exact;100.0;243;Schulstraße;30;45127;362073.83;5700681.21;
+41;Wiesenstraße;12;45130;A;Exakt;Exact;100.0;738;Wiesenstraße;12;45130;362422.99;5702265.8;
+42;Lindenallee;34;45127;A;Exakt;Exact;100.0;99;Lindenallee;34;45127;361563.69;5700545.87;
+43;Kastanienweg;29;45130;A;Exakt;Exact;100.0;713;Kastanienweg;29;45130;363307.87;5702020.79;
+44;Kirchweg;22;45127;A;Exakt;Exact;100.0;141;Kirchweg;22;45127;361473.99;5700707.98;
+45;Bahnhofstraße;56;45127;A;Exakt;Exact;100.0;62;Bahnhofstraße;56;45127;361807.5;5700385.05;
+46;Hauptstraße;24;45130;A;Exakt;Exact;100.0;588;Hauptstraße;24;45130;362554.53;5702106.19;
+47;Schulstraße;3;45130;A;Exakt;Exact;100.0;466;Schulstraße;3;45130;362335.41;5701815.44;
+48;Wiesenstraße;40;45130;A;Exakt;Exact;100.0;769;Wiesenstraße;40;45130;362731.34;5702266.2;
+49;Gartenstraße;31;45128;A;Exakt;Exact;100.0;281;Gartenstraße;31;45128;361540.2;5701173.52;
+50;Schulstraße;33;45130;A;Exakt;Exact;100.0;499;Schulstraße;33;45130;362663.1;5701814.26;
+51;Friedrich-Ebert-Straße;48;45128;A;Exakt;Exact;100.0;397;Friedrich-Ebert-Straße;48;45128;361717.29;5701465.0;
+52;Hauptstraße;45a;45130;A;Exakt;Exact;100.0;612;Hauptstraße;45a;45130;362804.4;5702133.41;
+53;Am Mühlenbach;40;45127;A;Exakt;Exact;100.0;203;Am Mühlenbach;40;45127;361933.02;5700790.84;
+54;Am Mühlenbach;1;45127;A;Exakt;Exact;100.0;160;Am Mühlenbach;1;45127;361905.69;5700371.11;
+55;Hauptstraße;15;45130;A;Exakt;Exact;100.0;578;Hauptstraße;15;45130;362467.78;5702132.17;
+56;Ringstraße;16;45128;A;Exakt;Exact;100.0;425;Ringstraße;16;45128;361934.44;5701264.96;
+57;Zur Alten Zeche;26;45130;A;Exakt;Exact;100.0;658;Zur Alten Zeche;26;45130;363173.3;5701977.21;
+58;Kastanienweg;18;45130;A;Exakt;Exact;100.0;700;Kastanienweg;18;45130;363333.76;5701888.09;
+59;Wiesenstraße;42;45130;A;Exakt;Exact;100.0;771;Wiesenstraße;42;45130;362750.44;5702265.15;
+60;Bahnhofstraße;53;45127;A;Exakt;Exact;100.0;58;Bahnhofstraße;53;45127;361783.07;5700414.56;
+61;Am Mühlenbach;42;45127;A;Exakt;Exact;100.0;205;Am Mühlenbach;42;45127;361934.15;5700812.88;
+62;Schulstraße;15;45130;A;Exakt;Exact;100.0;479;Schulstraße;15;45130;362464.58;5701814.12;
+63;Bergstraße;22;45130;A;Exakt;Exact;100.0;531;Bergstraße;22;45130;362533.29;5701947.76;
+64;Kastanienweg;25;45130;A;Exakt;Exact;100.0;708;Kastanienweg;25;45130;363306.89;5701976.63;
+65;Zur Alten Zeche;4;45130;A;Exakt;Exact;100.0;634;Zur Alten Zeche;4;45130;363172.63;5701734.47;
+66;Schulstraße;14;45130;A;Exakt;Exact;100.0;478;Schulstraße;14;45130;362443.17;5701785.5;
+67;Rosenweg;19;45128;A;Exakt;Exact;100.0;328;Rosenweg;19;45128;361408.85;5701335.19;
+68;Schulstraße;36;45130;A;Exakt;Exact;100.0;502;Schulstraße;36;45130;362685.99;5701787.62;
+69;Wiesenstraße;11;45130;A;Exakt;Exact;100.0;737;Wiesenstraße;11;45130;362421.78;5702293.14;
+70;Hauptstraße;6;45130;A;Exakt;Exact;100.0;568;Hauptstraße;6;45130;362355.0;5702104.7;
+71;Friedrich-Ebert-Straße;18;45128;A;Exakt;Exact;100.0;363;Friedrich-Ebert-Straße;18;45128;361386.21;5701464.6;
+72;Schulstraße;27a;45127;A;Exakt;Exact;100.0;240;Schulstraße;27a;45127;362044.7;5700667.83;
+73;Kirchweg;20;45127;A;Exakt;Exact;100.0;139;Kirchweg;20;45127;361449.26;5700707.01;
+74;Schulstraße;17;45130;A;Exakt;Exact;100.0;481;Schulstraße;17;45130;362486.68;5701812.32;
+75;Rosenweg;1;45128;A;Exakt;Exact;100.0;308;Rosenweg;1;45128;361210.48;5701335.94;
+76;Rosenweg;2;45128;A;Exakt;Exact;100.0;309;Rosenweg;2;45128;361213.13;5701305.39;
+77;Gartenstraße;39;45128;A;Exakt;Exact;100.0;290;Gartenstraße;39;45128;361630.61;5701175.02;
+78;Kastanienweg;33;45130;A;Exakt;Exact;100.0;717;Kastanienweg;33;45130;363307.25;5702064.68;
+79;Wiesenstraße;18a;45130;A;Exakt;Exact;100.0;745;Wiesenstraße;18a;45130;362495.53;5702266.11;
+80;Kirchweg;9;45127;A;Exakt;Exact;100.0;126;Kirchweg;9;45127;361338.63;5700735.84;
+81;Rosenweg;11;45128;A;Exakt;Exact;100.0;319;Rosenweg;11;45128;361322.15;5701333.93;
+82;Ringstraße;14;45128;A;Exakt;Exact;100.0;423;Ringstraße;14;45128;361933.75;5701244.79;
+83;Zur Alten Zeche;3;45130;A;Exakt;Exact;100.0;633;Zur Alten Zeche;3;45130;363144.34;5701732.21;
+84;Wiesenstraße;41;45130;A;Exakt;Exact;100.0;770;Wiesenstraße;41;45130;362752.91;5702294.11;
+85;Lindenallee;2;45127;A;Exakt;Exact;100.0;64;Lindenallee;2;45127;361213.65;5700547.48;
+86;Gartenstraße;14;45128;A;Exakt;Exact;100.0;262;Gartenstraße;14;45128;361343.68;5701147.62;
+87;Friedrich-Ebert-Straße;47;45128;A;Exakt;Exact;100.0;396;Friedrich-Ebert-Straße;47;45128;361716.16;5701493.73;
+88;Rosenweg;27a;45128;A;Exakt;Exact;100.0;337;Rosenweg;27a;45128;361504.37;5701332.89;
+89;Lindenallee;5;45127;A;Exakt;Exact;100.0;67;Lindenallee;5;45127;361257.05;5700574.16;
+90;Bergstraße;39;45130;A;Exakt;Exact;100.0;550;Bergstraße;39;45130;362729.48;5701973.77;
+91;Bahnhofstraße;9a;45127;A;Exakt;Exact;100.0;10;Bahnhofstraße;9a;45127;361306.88;5700414.36;
+92;Bergstraße;24;45130;A;Exakt;Exact;100.0;533;Bergstraße;24;45130;362552.1;5701947.54;
+93;Lindenallee;30;45127;A;Exakt;Exact;100.0;95;Lindenallee;30;45127;361521.74;5700546.28;
+94;Bergstraße;42;45130;A;Exakt;Exact;100.0;553;Bergstraße;42;45130;362752.18;5701947.91;
+95;Kastanienweg;35;45130;A;Exakt;Exact;100.0;719;Kastanienweg;35;45130;363306.74;5702086.11;
+96;Zur Alten Zeche;6;45130;A;Exakt;Exact;100.0;636;Zur Alten Zeche;6;45130;363174.65;5701755.94;
+97;Schulstraße;4;45130;A;Exakt;Exact;100.0;467;Schulstraße;4;45130;362333.52;5701785.27;
+98;Gartenstraße;49;45128;A;Exakt;Exact;100.0;301;Gartenstraße;49;45128;361739.25;5701174.71;
+99;Lindenallee;3;45127;A;Exakt;Exact;100.0;65;Lindenallee;3;45127;361233.19;5700574.56;
+100;Hauptstraße;4;45130;A;Exakt;Exact;100.0;566;Hauptstraße;4;45130;362332.01;5702107.43;
+101;Schulstraße;21;45130;A;Exakt;Exact;100.0;486;Schulstraße;21;45130;362531.02;5701813.02;
+102;Wiesenstraße;32;45130;A;Exakt;Exact;100.0;760;Wiesenstraße;32;45130;362641.5;5702264.11;
+103;Bergstraße;19;45130;A;Exakt;Exact;100.0;528;Bergstraße;19;45130;362508.06;5701974.15;
+104;Kastanienweg;38;45130;A;Exakt;Exact;100.0;723;Kastanienweg;38;45130;363332.72;5702106.86;
+105;Wiesenstraße;20;45130;A;Exakt;Exact;100.0;747;Wiesenstraße;20;45130;362511.21;5702264.55;
+106;Friedrich-Ebert-Straße;20;45128;A;Exakt;Exact;100.0;366;Friedrich-Ebert-Straße;20;45128;361411.98;5701464.47;
+107;Wiesenstraße;35;45130;A;Exakt;Exact;100.0;763;Wiesenstraße;35;45130;362684.55;5702293.15;
+108;Hauptstraße;27;45130;A;Exakt;Exact;100.0;591;Hauptstraße;27;45130;362598.42;5702132.4;
+109;Hauptstraße;42;45130;A;Exakt;Exact;100.0;608;Hauptstraße;42;45130;362751.41;5702106.66;
+110;Zur Alten Zeche;34;45130;A;Exakt;Exact;100.0;667;Zur Alten Zeche;34;45130;363172.46;5702064.04;
+111;Friedrich-Ebert-Straße;46;45128;A;Exakt;Exact;100.0;395;Friedrich-Ebert-Straße;46;45128;361695.98;5701464.32;
+112;Schulstraße;25;45127;A;Exakt;Exact;100.0;237;Schulstraße;25;45127;362047.0;5700637.08;
+113;Friedrich-Ebert-Straße;30;45128;A;Exakt;Exact;100.0;377;Friedrich-Ebert-Straße;30;45128;361518.7;5701464.3;
+114;Gartenstraße;28;45128;A;Exakt;Exact;100.0;278;Gartenstraße;28;45128;361497.58;5701146.26;
+115;Wiesenstraße;8;45130;A;Exakt;Exact;100.0;733;Wiesenstraße;8;45130;362379.24;5702264.66;
+116;Am Mühlenbach;26;45127;A;Exakt;Exact;100.0;187;Am Mühlenbach;26;45127;361933.84;5700635.22;
+117;Wiesenstraße;39;45130;A;Exakt;Exact;100.0;768;Wiesenstraße;39;45130;362728.32;5702293.02;
+118;Gartenstraße;24;45128;A;Exakt;Exact;100.0;273;Gartenstraße;24;45128;361453.34;5701146.72;
+119;Hauptstraße;38;45130;A;Exakt;Exact;100.0;604;Hauptstraße;38;45130;362706.39;5702106.96;
+120;Schulstraße;20;45130;A;Exakt;Exact;100.0;485;Schulstraße;20;45130;362508.57;5701785.84;
+121;FRIEDRICH-EBERT-STRASSE;14;45128;B;Normalisiert;Normalised;100.0;359;Friedrich-Ebert-Straße;14;45128;361342.74;5701464.21;
+122;Schulstrasse;10;45127;B;Normalisiert;Normalised;100.0;221;Schulstraße;10;45127;362074.62;5700459.86;
+123;HAUPTSTRASSE;54a;45130;B;Normalisiert;Normalised;100.0;622;Hauptstraße;54a;45130;362893.72;5702107.32;
+124;hauptstraße;1;45130;B;Normalisiert;Normalised;100.0;563;Hauptstraße;1;45130;362310.83;5702132.86;
+125;Bahnhofstrasse;55;45127;B;Normalisiert;Normalised;100.0;61;Bahnhofstraße;55;45127;361805.81;5700415.82;
+126; wiesenstraße  ;18;45130;B;Normalisiert;Normalised;100.0;744;Wiesenstraße;18;45130;362487.53;5702266.11;
+127;wiesenstraße;3 ;45130;B;Normalisiert;Normalised;100.0;728;Wiesenstraße;3;45130;362335.34;5702295.53;
+128;Berg Straße;18a;45130;B;Normalisiert;Normalised;100.0;527;Bergstraße;18a;45130;362495.46;5701947.16;
+129;FRIEDRICH-EBERT-STRASSE;3;45128;B;Normalisiert;Normalised;100.0;347;Friedrich-Ebert-Straße;3;45128;361233.94;5701494.9;
+130;Wiesenstrasse;9a;45130;B;Normalisiert;Normalised;100.0;735;Wiesenstraße;9a;45130;362407.75;5702293.64;
+131;ZUR ALTEN ZECHE;13;45130;B;Normalisiert;Normalised;100.0;644;Zur Alten Zeche;13;45130;363144.03;5701843.21;
+132;kastanienweg;34;45130;B;Normalisiert;Normalised;100.0;718;Kastanienweg;34;45130;363335.32;5702064.96;
+133;Schulstrasse;28;45130;B;Normalisiert;Normalised;100.0;494;Schulstraße;28;45130;362596.8;5701785.54;
+134; hauptstraße  ;36;45130;B;Normalisiert;Normalised;100.0;601;Hauptstraße;36;45130;362687.69;5702104.27;
+135;lindenallee;12 ;45127;B;Normalisiert;Normalised;100.0;75;Lindenallee;12;45127;361320.34;5700545.94;
+136;Ring Straße;35;45128;B;Normalisiert;Normalised;100.0;446;Ringstraße;35;45128;361906.21;5701486.17;
+137;KIRCHWEG;11;45127;B;Normalisiert;Normalised;100.0;129;Kirchweg;11;45127;361362.38;5700734.7;
+138;Bergstrasse;20;45130;B;Normalisiert;Normalised;100.0;529;Bergstraße;20;45130;362509.82;5701946.69;
+139;LINDENALLEE;44;45127;B;Normalisiert;Normalised;100.0;110;Lindenallee;44;45127;361676.0;5700547.34;
+140;bahnhofstraße;24;45127;B;Normalisiert;Normalised;100.0;26;Bahnhofstraße;24;45127;361452.4;5700385.11;
+141;  rosenweg ;12;45128;B;Normalisiert;Normalised;100.0;320;Rosenweg;12;45128;361321.74;5701306.92;
+142; schulstraße  ;21;45127;B;Normalisiert;Normalised;100.0;233;Schulstraße;21;45127;362045.66;5700592.52;
+143;kirchweg;29 ;45127;B;Normalisiert;Normalised;100.0;149;Kirchweg;29;45127;361560.62;5700732.03;
+144;Garten Straße;6;45128;B;Normalisiert;Normalised;100.0;253;Gartenstraße;6;45128;361256.51;5701145.1;
+145;LINDENALLEE;35;45127;B;Normalisiert;Normalised;100.0;100;Lindenallee;35;45127;361586.92;5700574.69;
+146;Bahnhofstrasse;23;45127;B;Normalisiert;Normalised;100.0;25;Bahnhofstraße;23;45127;361452.32;5700412.93;
+147;BERGSTRASSE;1;45130;B;Normalisiert;Normalised;100.0;508;Bergstraße;1;45130;362312.64;5701975.35;
+148;ringstraße;44;45128;B;Normalisiert;Normalised;100.0;456;Ringstraße;44;45128;361932.15;5701574.01;
+149;Am Muehlenbach;19;45127;B;Normalisiert;Normalised;100.0;180;Am Mühlenbach;19;45127;361904.1;5700570.95;
+150; schulstraße  ;10;45130;B;Normalisiert;Normalised;100.0;474;Schulstraße;10;45130;362398.39;5701786.53;
+151;gartenstraße;22 ;45128;B;Normalisiert;Normalised;100.0;271;Gartenstraße;22;45128;361430.88;5701144.88;
+152;Garten Straße;9a;45128;B;Normalisiert;Normalised;100.0;257;Gartenstraße;9a;45128;361308.16;5701172.55;
+153;AM MÜHLENBACH;31;45127;B;Normalisiert;Normalised;100.0;193;Am Mühlenbach;31;45127;361906.57;5700701.6;
+154;Ringstrasse;36;45128;B;Normalisiert;Normalised;100.0;447;Ringstraße;36;45128;361933.82;5701485.29;
+155;LINDENALLEE;9;45127;B;Normalisiert;Normalised;100.0;71;Lindenallee;9;45127;361301.51;5700575.33;
+156;kastanienweg;24;45130;B;Normalisiert;Normalised;100.0;707;Kastanienweg;24;45130;363334.71;5701953.14;
+157;Hauptstrasse;16;45130;B;Normalisiert;Normalised;100.0;579;Hauptstraße;16;45130;362467.13;5702107.47;
+158; schulstraße  ;2;45130;B;Normalisiert;Normalised;100.0;465;Schulstraße;2;45130;362312.6;5701787.41;
+159;gartenstraße;29 ;45128;B;Normalisiert;Normalised;100.0;279;Gartenstraße;29;45128;361518.11;5701174.57;
+160;ROSENWEG;16;45128;B;Normalisiert;Normalised;100.0;324;Rosenweg;16;45128;361365.86;5701306.44;
+161;ROSENWEG;20;45128;B;Normalisiert;Normalised;100.0;329;Rosenweg;20;45128;361409.36;5701307.52;
+162;ZUR ALTEN ZECHE;42;45130;B;Normalisiert;Normalised;100.0;676;Zur Alten Zeche;42;45130;363175.02;5702153.04;
+163;AM MÜHLENBACH;9a;45127;B;Normalisiert;Normalised;100.0;169;Am Mühlenbach;9a;45127;361904.59;5700466.51;
+164;schulstraße;12;45127;B;Normalisiert;Normalised;100.0;223;Schulstraße;12;45127;362073.89;5700483.6;
+165;Wiesenstrasse;33;45130;B;Normalisiert;Normalised;100.0;761;Wiesenstraße;33;45130;362665.72;5702295.36;
+166; gartenstraße  ;44;45128;B;Normalisiert;Normalised;100.0;295;Gartenstraße;44;45128;361674.8;5701147.07;
+167;gartenstraße;12 ;45128;B;Normalisiert;Normalised;100.0;260;Gartenstraße;12;45128;361321.63;5701146.17;
+168;Ring Straße;1;45128;B;Normalisiert;Normalised;100.0;409;Ringstraße;1;45128;361906.68;5701113.43;
+169;FRIEDRICH-EBERT-STRASSE;7;45128;B;Normalisiert;Normalised;100.0;351;Friedrich-Ebert-Straße;7;45128;361276.72;5701492.06;
+170;FRIEDRICH-EBERT-STRASSE;53;45128;B;Normalisiert;Normalised;100.0;402;Friedrich-Ebert-Straße;53;45128;361782.16;5701495.03;
+171;WIESENSTRASSE;24;45130;B;Normalisiert;Normalised;100.0;751;Wiesenstraße;24;45130;362555.4;5702265.14;
+172;bahnhofstraße;21;45127;B;Normalisiert;Normalised;100.0;23;Bahnhofstraße;21;45127;361432.82;5700412.18;
+173;Hauptstrasse;59;45130;B;Normalisiert;Normalised;100.0;627;Hauptstraße;59;45130;362949.6;5702132.57;
+174; hauptstraße  ;29;45130;B;Normalisiert;Normalised;100.0;594;Hauptstraße;29;45130;362620.6;5702135.08;
+175;bahnhofstraße;3 ;45127;B;Normalisiert;Normalised;100.0;3;Bahnhofstraße;3;45127;361234.95;5700414.71;
+176;Ringstraße;7;;B;Normalisiert;Normalised;100.0;415;Ringstraße;7;45128;361905.62;5701178.06;ohne PLZ, eindeutig · no postcode, unique
+177;Gartenstraße;5;;B;Normalisiert;Normalised;100.0;252;Gartenstraße;5;45128;361257.06;5701174.09;ohne PLZ, eindeutig · no postcode, unique
+178;Rosenweg;18a;;B;Normalisiert;Normalised;100.0;327;Rosenweg;18a;45128;361397.4;5701304.73;ohne PLZ, eindeutig · no postcode, unique
+179;Zur Alten Zeche;28;;B;Normalisiert;Normalised;100.0;661;Zur Alten Zeche;28;45130;363175.68;5701996.35;ohne PLZ, eindeutig · no postcode, unique
+180;Kastanienweg;9;;B;Normalisiert;Normalised;100.0;690;Kastanienweg;9;45130;363306.22;5701801.17;ohne PLZ, eindeutig · no postcode, unique
+181;Kstanienweg;39;45130;C;Unscharf;Fuzzy;95.7;724;Kastanienweg;39;45130;363307.79;5702129.95;
+182;Ringstraeß;47;45128;C;Unscharf;Fuzzy;90.9;460;Ringstraße;47;45128;361906.1;5701617.83;
+183;Hauptetraße;48;45130;C;Unscharf;Fuzzy;91.7;615;Hauptstraße;48;45130;362816.43;5702107.38;
+184;Ringtraße;41;45128;C;Unscharf;Fuzzy;95.2;453;Ringstraße;41;45128;361907.25;5701551.54;
+185;Schulstraeß;18;45127;C;Unscharf;Fuzzy;91.7;229;Schulstraße;18;45127;362072.8;5700546.1;
+186;Schulseraße;38;45130;C;Unscharf;Fuzzy;91.7;505;Schulstraße;38;45130;362708.43;5701785.41;
+187;Linenallee;33;45127;C;Unscharf;Fuzzy;95.2;98;Lindenallee;33;45127;361562.39;5700573.72;
+188;Krichweg;30;45127;C;Unscharf;Fuzzy;87.5;150;Kirchweg;30;45127;361561.27;5700705.2;
+189;Rinestraße;26;45128;C;Unscharf;Fuzzy;90.9;436;Ringstraße;26;45128;361935.69;5701376.03;
+190;Am Mühlenbch;30;45127;C;Unscharf;Fuzzy;96.3;192;Am Mühlenbach;30;45127;361935.87;5700679.12;
+191;Bergstraeß;11;45130;C;Unscharf;Fuzzy;90.9;519;Bergstraße;11;45130;362423.3;5701973.93;
+192;Hauptstreße;56;45130;C;Unscharf;Fuzzy;91.7;624;Hauptstraße;56;45130;362906.81;5702105.24;
+193;Bhnhofstraße;50;45127;C;Unscharf;Fuzzy;96.3;55;Bahnhofstraße;50;45127;361741.88;5700387.44;
+194;Zur Alten eZche;40;45130;C;Unscharf;Fuzzy;93.3;674;Zur Alten Zeche;40;45130;363174.62;5702128.71;
+195;Resenweg;14;45128;C;Unscharf;Fuzzy;87.5;322;Rosenweg;14;45128;361345.32;5701304.35;
+196;Bahnhofstrße;43;45127;C;Unscharf;Fuzzy;96.3;47;Bahnhofstraße;43;45127;361673.6;5700412.88;
+197;Friedrich-Ebert-Straeß;42;45128;C;Unscharf;Fuzzy;93.3;390;Friedrich-Ebert-Straße;42;45128;361653.0;5701466.28;
+198;Hauptstraßa;53;45130;C;Unscharf;Fuzzy;91.7;620;Hauptstraße;53;45130;362884.57;5702132.11;
+199;Friedrich-Eber-Straße;33;45128;C;Unscharf;Fuzzy;97.7;380;Friedrich-Ebert-Straße;33;45128;361562.93;5701494.83;
+200;Krichweg;15;45127;C;Unscharf;Fuzzy;87.5;133;Kirchweg;15;45127;361405.68;5700734.33;
+201;Kastanieneeg;31;45130;C;Unscharf;Fuzzy;91.7;715;Kastanienweg;31;45130;363307.75;5702041.24;
+202;Rsenweg;26;45128;C;Unscharf;Fuzzy;93.3;335;Rosenweg;26;45128;361475.96;5701307.17;
+203;Haupttsraße;36a;45130;C;Unscharf;Fuzzy;91.7;602;Hauptstraße;36a;45130;362695.69;5702104.27;
+204;Bahnhoestraße;45;45127;C;Unscharf;Fuzzy;92.9;49;Bahnhofstraße;45;45127;361694.36;5700412.19;
+205;Krchweg;17;45127;C;Unscharf;Fuzzy;93.3;135;Kirchweg;17;45127;361426.82;5700734.86;
+206;Zur Alten eZche;36a;45130;C;Unscharf;Fuzzy;93.3;670;Zur Alten Zeche;36a;45130;363174.91;5702095.28;
+207;Am Mühleebach;32;45127;C;Unscharf;Fuzzy;92.9;194;Am Mühlenbach;32;45127;361935.92;5700702.14;
+208;Schulstraß;32;45127;C;Unscharf;Fuzzy;95.7;245;Schulstraße;32;45127;362074.38;5700703.8;
+209;Zur Aletn Zeche;11;45130;C;Unscharf;Fuzzy;93.3;642;Zur Alten Zeche;11;45130;363146.67;5701820.18;
+210;Bahnhofstraßa;51;45127;C;Unscharf;Fuzzy;92.9;56;Bahnhofstraße;51;45127;361760.05;5700414.88;
+211;Huptstraße;31;45130;C;Unscharf;Fuzzy;95.7;596;Hauptstraße;31;45130;362641.81;5702132.91;
+212;Hauptstrßae;18a;45130;C;Unscharf;Fuzzy;91.7;582;Hauptstraße;18a;45130;362497.86;5702104.24;
+213;Kerchweg;23;45127;C;Unscharf;Fuzzy;87.5;142;Kirchweg;23;45127;361492.29;5700732.85;
+214;Bergstrße;29;45130;C;Unscharf;Fuzzy;95.2;539;Bergstraße;29;45130;362618.56;5701975.79;
+215;Zur Alten Zeceh;31;45130;C;Unscharf;Fuzzy;93.3;664;Zur Alten Zeche;31;45130;363145.58;5702041.24;
+216;Am Müelenbach;27a;45127;C;Unscharf;Fuzzy;92.9;189;Am Mühlenbach;27a;45127;361907.18;5700664.91;
+217;Brgstraße;36;45130;C;Unscharf;Fuzzy;95.2;546;Bergstraße;36;45130;362685.66;5701944.4;
+218;Krichweg;4;45127;C;Unscharf;Fuzzy;87.5;121;Kirchweg;4;45127;361272.62;5700705.19;
+219;Lindenaelee;43;45127;C;Unscharf;Fuzzy;90.9;109;Lindenallee;43;45127;361674.2;5700572.2;
+220;Ringtraße;45a;45128;C;Unscharf;Fuzzy;95.2;458;Ringstraße;45a;45128;361906.36;5701605.48;
+221;Bahnhofstraße;58;45127;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;62;Bahnhofstraße;56;45127;361807.5;5700385.05;Hausnummer 58 fehlt, nächste 56 · house number missing, nearest 56
+222;Lindenallee;54;45127;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;117;Lindenallee;50;45127;361739.06;5700547.14;Hausnummer 54 fehlt, nächste 50 · house number missing, nearest 50
+223;Kirchweg;44;45127;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;159;Kirchweg;38;45127;361649.38;5700704.37;Hausnummer 44 fehlt, nächste 38 · house number missing, nearest 38
+224;Am Mühlenbach;48;45127;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;210;Am Mühlenbach;46;45127;361933.26;5700857.39;Hausnummer 48 fehlt, nächste 46 · house number missing, nearest 46
+225;Schulstraße;38;45127;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;247;Schulstraße;34;45127;362074.88;5700724.02;Hausnummer 38 fehlt, nächste 34 · house number missing, nearest 34
+226;Gartenstraße;60;45128;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;306;Gartenstraße;54;45128;361785.4;5701146.4;Hausnummer 60 fehlt, nächste 54 · house number missing, nearest 54
+227;Rosenweg;36;45128;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;344;Rosenweg;34;45128;361562.77;5701304.48;Hausnummer 36 fehlt, nächste 34 · house number missing, nearest 34
+228;Friedrich-Ebert-Straße;62;45128;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;408;Friedrich-Ebert-Straße;58;45128;361827.39;5701465.33;Hausnummer 62 fehlt, nächste 58 · house number missing, nearest 58
+229;Ringstraße;56;45128;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;463;Ringstraße;50;45128;361933.88;5701641.88;Hausnummer 56 fehlt, nächste 50 · house number missing, nearest 50
+230;Schulstraße;42;45130;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;507;Schulstraße;40;45130;362730.71;5701786.88;Hausnummer 42 fehlt, nächste 40 · house number missing, nearest 40
+231;Bergstraße;54;45130;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;562;Bergstraße;50;45130;362838.27;5701947.06;Hausnummer 54 fehlt, nächste 50 · house number missing, nearest 50
+232;Hauptstraße;68;45130;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;630;Hauptstraße;62;45130;362971.68;5702105.36;Hausnummer 68 fehlt, nächste 62 · house number missing, nearest 62
+233;Zur Alten Zeche;48;45130;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;681;Zur Alten Zeche;46;45130;363174.51;5702194.6;Hausnummer 48 fehlt, nächste 46 · house number missing, nearest 46
+234;Kastanienweg;44;45130;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;725;Kastanienweg;40;45130;363332.91;5702128.55;Hausnummer 44 fehlt, nächste 40 · house number missing, nearest 40
+235;Wiesenstraße;48;45130;D;Nur Straße (nächste Hausnummer);Street only (nearest house number);100.0;771;Wiesenstraße;42;45130;362750.44;5702265.15;Hausnummer 48 fehlt, nächste 42 · house number missing, nearest 42
+236;Im Winkel;3;45127;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+237;Talsperrenweg;4;45127;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+238;Uhlandplatz;5;45127;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+239;Am Kanal;6;45127;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+240;Möwenstieg;7;45127;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+241;Pfarrer-Kneipp-Ring;8;45128;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+242;Ostpark;9;45128;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+243;Hügelpfad;10;45128;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+244;Zum Sportplatz;11;45128;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+245;Fasanenhof;12;45130;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+246;Erlenbruch;13;45130;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+247;Heideblick;14;45130;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+248;Burgtor;15;45130;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+249;Am Wasserturm;16;45130;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
+250;Quellenhang;17;45130;E;Kein Treffer;No match;0.0;;;;;;;Straße nicht gefunden · street not found
